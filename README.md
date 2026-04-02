@@ -15,6 +15,11 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    ```bash
    npx expo start
    ```
+3. Download expo go in you Smart Phone
+    link: [https://play.google.com/store/apps/details?id=host.exp.exponent&hl=en_IN]
+    scan the QR code through the app
+
+   ***NOTE:- Make sure your laptop/PC and Smartphone connected to same WIFI***
 
 In the output, you'll find options to open the app in a
 
